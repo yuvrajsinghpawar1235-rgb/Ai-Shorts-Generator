@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Professional Shorts Generator</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 50px auto; text-align: center; background: #121212; color: white;}
+        .box { border: 2px dashed #3498db; padding: 40px; border-radius: 10px; background: #1e1e1e; }
+        input[type="file"] { margin: 20px 0; }
+        button { background: #3498db; color: white; border: none; padding: 12px 24px; border-radius: 5px; cursor: pointer; font-size: 16px; }
+        button:hover { background: #2980b9; }
+    </style>
+</head>
+<body>
+    <h1>AI Shorts Studio 🎬</h1>
+    <p>Upload a wide video to automatically create an AI-reframed professional Short.</p>
+    <div class="box">
+        <form action="/process" method="post" enctype="multipart/form-data">
+            <input type="file" name="video" accept="video/*" required><br><br>
+            <button type="submit">Generate Professional Short</button>
+        </form>
+    </div>
+</body>
+</html>
